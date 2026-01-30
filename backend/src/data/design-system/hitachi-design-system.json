@@ -1,0 +1,547 @@
+{
+  "$schema": "./hitachi-design-system-schema.json",
+  "version": "2.0.0",
+  "lastUpdated": "2026-01-22",
+  "designSystem": {
+    "name": "Hitachi Next Design System for Syncfusion",
+    "description": "Design system with Hitachi color tokens and spacing applied to Syncfusion components via custom CSS classes with light and dark theme support",
+    "documentation": "https://pentaho.github.io/uikit-docs/master"
+  },
+  "activeTheme": "light",
+  "themes": {
+    "dark": {
+      "colorTokens": {
+        "primary": {
+          "primary": "#639FE3",
+          "primaryDeep": "#82B2E8",
+          "primaryStrong": "#82B2E8",
+          "primarySubtle": "#82B2E84C",
+          "primaryDimmed": "#82B2E84C",
+          "description": "Core brand colors for main actions, primary buttons, and high-priority UI elements"
+        },
+        "positive": {
+          "positive": "#84D930",
+          "positiveDeep": "#63A621",
+          "positiveStrong": "#70BF21",
+          "positiveDimmed": "#D7E6CF",
+          "positiveSubtle": "#D7E6CF",
+          "positiveBorder": "#D7E6CF",
+          "description": "Success, confirmation, progress, or completed states"
+        },
+        "warning": {
+          "warning": "#E68C17",
+          "warningDeep": "#FE6B51",
+          "warningStrong": "#F57B36",
+          "warningDimmed": "#FBF2D8",
+          "warningSubtle": "#FBF2D8",
+          "warningBorder": "#FBF2D8",
+          "description": "Caution, potential issues, or important notices"
+        },
+        "negative": {
+          "negative": "#FF5E6C",
+          "negativeDeep": "#D92750",
+          "negativeStrong": "#EC3D57",
+          "negativeDimmed": "#F4D3D4",
+          "negativeSubtle": "#F4D3D4",
+          "negativeBorder": "#F4D3D4",
+          "description": "Errors, critical alerts, or destructive actions"
+        },
+        "info": {
+          "info": "#7EBAD6",
+          "infoDeep": "#7EBAD6",
+          "infoStrong": "#7EBAD6",
+          "infoDimmed": "#D8E6F1",
+          "infoSubtle": "#D8E6F1",
+          "infoBorder": "#D8E6F1",
+          "description": "Tips, contextual content, and non-critical informative messages"
+        },
+        "accent": {
+          "accent": "#6366F1",
+          "accentDeep": "#4338CA",
+          "accentStrong": "#4F46E5",
+          "accentSubtle": "#312E81",
+          "accentDimmed": "#1E1B4B",
+          "accentBorder": "#3730A3",
+          "description": "Highlights, decorative elements, and emphasis"
+        },
+        "text": {
+          "text": "#CCCCCC",
+          "textSubtle": "#9A9999",
+          "textDisabled": "#656565",
+          "textDimmed": "#313131",
+          "textLight": "#FBFCFC",
+          "textDark": "#414141",
+          "description": "Readable body text, headings and captions"
+        },
+        "background": {
+          "bgPage": "#282828",
+          "bgContainer": "#313131",
+          "bgPageSecondary": "#1F1F1F",
+          "bgContainerSecondary": "#313131",
+          "bgHover": "#82B2E84C",
+          "bgDisabled": "#1F1F1F",
+          "bgOverlay": "rgba(0, 0, 0, 0.5)",
+          "description": "Surface colors for pages, sections, containers, modals, and overlays"
+        },
+        "border": {
+          "border": "#4B4B4B",
+          "borderSubtle": "#1F1F1F",
+          "borderStrong": "#6C6B6B",
+          "borderDisabled": "#999999",
+          "description": "Subtle lines for component edges, dividers, inputs, and visual boundaries"
+        }
+      }
+    },
+    "light": {
+      "colorTokens": {
+        "primary": {
+          "primary": "#2064B4",
+          "primaryDeep": "#1775E0",
+          "primaryStrong": "#1775E0",
+          "primarySubtle": "#1775E019",
+          "primaryDimmed": "#1775E019",
+          "description": "Core brand colors for main actions, primary buttons, and high-priority UI elements"
+        },
+        "positive": {
+          "positive": "#478B1A",
+          "positiveDeep": "#227A10",
+          "positiveStrong": "#709C27",
+          "positiveDimmed": "#D7E6CF",
+          "positiveSubtle": "#D7E6CF",
+          "positiveBorder": "#D7E6CF",
+          "description": "Success, confirmation, progress, or completed states"
+        },
+        "warning": {
+          "warning": "#F9C846",
+          "warningDeep": "#F27C27",
+          "warningStrong": "#F8AC39",
+          "warningDimmed": "#FBF2D8",
+          "warningSubtle": "#FBF2D8",
+          "warningBorder": "#FBF2D8",
+          "description": "Caution, potential issues, or important notices"
+        },
+        "negative": {
+          "negative": "#D43136",
+          "negativeDeep": "#B41B3A",
+          "negativeStrong": "#ED4747",
+          "negativeDimmed": "#F4D3D4",
+          "negativeSubtle": "#F4D3D4",
+          "negativeBorder": "#F4D3D4",
+          "description": "Errors, critical alerts, or destructive actions"
+        },
+        "info": {
+          "info": "#4D8AC0",
+          "infoDeep": "#4D8AC0",
+          "infoStrong": "#4D8AC0",
+          "infoDimmed": "#D8E6F1",
+          "infoSubtle": "#D8E6F1",
+          "infoBorder": "#D8E6F1",
+          "description": "Tips, contextual content, and non-critical informative messages"
+        },
+        "accent": {
+          "accent": "#4F46E5",
+          "accentDeep": "#3730A3",
+          "accentStrong": "#4338CA",
+          "accentSubtle": "#E0E7FF",
+          "accentDimmed": "#EEF2FF",
+          "accentBorder": "#C7D2FE",
+          "description": "Highlights, decorative elements, and emphasis"
+        },
+        "text": {
+          "text": "#414141",
+          "textSubtle": "#6C6B6B",
+          "textDisabled": "#999999",
+          "textDimmed": "#FBFCFC",
+          "textLight": "#FBFCFC",
+          "textDark": "#414141",
+          "description": "Readable body text, headings and captions"
+        },
+        "background": {
+          "bgPage": "#F4F5F5",
+          "bgContainer": "#FBFCFC",
+          "bgPageSecondary": "#E8E8E8",
+          "bgContainerSecondary": "#FBFCFC",
+          "bgHover": "#1775E019",
+          "bgDisabled": "#E8E8E8",
+          "bgOverlay": "rgba(0, 0, 0, 0.3)",
+          "description": "Surface colors for pages, sections, containers, modals, and overlays"
+        },
+        "border": {
+          "border": "#CCCED0",
+          "borderSubtle": "#E8E8E8",
+          "borderStrong": "#6C6B6B",
+          "borderDisabled": "#999999",
+          "description": "Subtle lines for component edges, dividers, inputs, and visual boundaries"
+        }
+      }
+    }
+  },
+  "colorTokens": {
+    "primary": {
+      "primary": "#639FE3",
+      "primaryDeep": "#82B2E8",
+      "primaryStrong": "#82B2E8",
+      "primarySubtle": "#82B2E84C",
+      "primaryDimmed": "#82B2E84C",
+      "description": "Core brand colors for main actions, primary buttons, and high-priority UI elements"
+    },
+    "positive": {
+      "positive": "#84D930",
+      "positiveDeep": "#63A621",
+      "positiveStrong": "#70BF21",
+      "positiveDimmed": "#D7E6CF",
+      "positiveSubtle": "#D7E6CF",
+      "positiveBorder": "#D7E6CF",
+      "description": "Success, confirmation, progress, or completed states"
+    },
+    "warning": {
+      "warning": "#E68C17",
+      "warningDeep": "#FE6B51",
+      "warningStrong": "#F57B36",
+      "warningDimmed": "#FBF2D8",
+      "warningSubtle": "#FBF2D8",
+      "warningBorder": "#FBF2D8",
+      "description": "Caution, potential issues, or important notices"
+    },
+    "negative": {
+      "negative": "#FF5E6C",
+      "negativeDeep": "#D92750",
+      "negativeStrong": "#EC3D57",
+      "negativeDimmed": "#F4D3D4",
+      "negativeSubtle": "#F4D3D4",
+      "negativeBorder": "#F4D3D4",
+      "description": "Errors, critical alerts, or destructive actions"
+    },
+    "info": {
+      "info": "#7EBAD6",
+      "infoDeep": "#7EBAD6",
+      "infoStrong": "#7EBAD6",
+      "infoDimmed": "#D8E6F1",
+      "infoSubtle": "#D8E6F1",
+      "infoBorder": "#D8E6F1",
+      "description": "Tips, contextual content, and non-critical informative messages"
+    },
+    "accent": {
+      "accent": "#6366F1",
+      "accentDeep": "#4338CA",
+      "accentStrong": "#4F46E5",
+      "accentSubtle": "#312E81",
+      "accentDimmed": "#1E1B4B",
+      "accentBorder": "#3730A3",
+      "description": "Highlights, decorative elements, and emphasis"
+    },
+    "text": {
+      "text": "#CCCCCC",
+      "textSubtle": "#9A9999",
+      "textDisabled": "#656565",
+      "textDimmed": "#313131",
+      "textLight": "#FBFCFC",
+      "textDark": "#414141",
+      "description": "Readable body text, headings and captions"
+    },
+    "background": {
+      "bgPage": "#282828",
+      "bgContainer": "#313131",
+      "bgPageSecondary": "#1F1F1F",
+      "bgContainerSecondary": "#313131",
+      "bgHover": "#82B2E84C",
+      "bgDisabled": "#1F1F1F",
+      "bgOverlay": "rgba(0, 0, 0, 0.5)",
+      "description": "Surface colors for pages, sections, containers, modals, and overlays"
+    },
+    "border": {
+      "border": "#4B4B4B",
+      "borderSubtle": "#1F1F1F",
+      "borderStrong": "#6C6B6B",
+      "borderDisabled": "#999999",
+      "description": "Subtle lines for component edges, dividers, inputs, and visual boundaries"
+    }
+  },
+  "spacing": {
+    "description": "Spacing system based on 8px grid",
+    "units": {
+      "xxs": "4px",
+      "xs": "8px",
+      "sm": "16px",
+      "md": "24px",
+      "lg": "32px",
+      "xl": "40px"
+    }
+  },
+  "breakpoints": {
+    "description": "Responsive breakpoints for layout components",
+    "values": {
+      "xs": {
+        "minWidth": "0px",
+        "gutter": "16px",
+        "columns": 4
+      },
+      "sm": {
+        "minWidth": "600px",
+        "gutter": "16px",
+        "columns": 8
+      },
+      "md": {
+        "minWidth": "960px",
+        "gutter": "32px",
+        "columns": 12
+      },
+      "lg": {
+        "minWidth": "1270px",
+        "gutter": "32px",
+        "columns": 12
+      },
+      "xl": {
+        "minWidth": "1920px",
+        "gutter": "32px",
+        "columns": 12
+      }
+    }
+  },
+  "icons": {
+    "description": "Icon system using Syncfusion e-icons or custom SVG",
+    "package": "@syncfusion/ej2-react-buttons",
+    "sizes": {
+      "xs": "12px",
+      "sm": "16px",
+      "md": "24px",
+      "lg": "32px",
+      "xl": "48px"
+    },
+    "usage": "Use Syncfusion e-icons CSS classes (e-icons e-add) or embed SVG inline",
+    "availableIcons": [
+      "e-add", "e-close", "e-edit", "e-delete", "e-search", "e-settings",
+      "e-user", "e-calendar", "e-chart", "e-grid", "e-filter", "e-download",
+      "e-upload", "e-refresh", "e-check", "e-warning", "e-error", "e-info"
+    ],
+    "customSvg": {
+      "enabled": true,
+      "description": "Embed SVG directly in JSX when Syncfusion icons are insufficient",
+      "example": "<svg viewBox='0 0 24 24' width={size} height={size}><path d='...' /></svg>"
+    }
+  },
+  "layoutComponents": {
+    "description": "Use HTML semantic elements with custom CSS classes for layout",
+    "Container": {
+      "element": "div",
+      "description": "Center content horizontally with max-width constraints",
+      "classes": ["ds-container", "ds-container-sm", "ds-container-md", "ds-container-lg", "ds-container-xl"],
+      "example": "<div className='ds-container ds-container-md'>{children}</div>"
+    },
+    "Grid": {
+      "element": "div",
+      "description": "Responsive grid layout using CSS Grid",
+      "classes": ["ds-grid", "ds-grid-cols-2", "ds-grid-cols-3", "ds-grid-cols-4", "ds-grid-cols-6", "ds-grid-cols-12"],
+      "responsive": ["ds-grid-cols-xs-4", "ds-grid-cols-sm-8", "ds-grid-cols-md-12"],
+      "example": "<div className='ds-grid ds-grid-cols-md-12 ds-gap-md'>{children}</div>"
+    },
+    "Flex": {
+      "element": "div",
+      "description": "Flexbox layout for horizontal/vertical alignment",
+      "classes": ["ds-flex", "ds-flex-row", "ds-flex-col", "ds-items-center", "ds-justify-between"],
+      "example": "<div className='ds-flex ds-items-center ds-gap-sm'>{children}</div>"
+    }
+  },
+  "stylingApproach": {
+    "primary": "Syncfusion Native Classes with CSS Variable Overrides",
+    "description": "All Syncfusion components automatically inherit Hitachi design tokens via CSS variable overrides. Use Syncfusion's native classes (e-primary, e-success, e-warning, e-danger) - no custom ds-btn-* classes needed.",
+    "syncfusionIntegration": {
+      "cssClass": "Use Syncfusion's native classes - components are automatically themed",
+      "example": "<ButtonComponent cssClass='e-primary'>Save</ButtonComponent>"
+    },
+    "alternative": "For custom elements, use ds-* utility classes (ds-p-md, ds-flex) or CSS variables (var(--ds-color-primary))",
+    "prohibitions": [
+      "NO Hitachi Vantara UI Kit components (HvButton, HvCard, HvGrid, etc.)",
+      "NO @hitachivantara/uikit-react-* imports",
+      "NO raw hex colors (use CSS variables: var(--ds-color-primary))",
+      "NO hardcoded spacing (use utility classes: ds-p-sm, ds-m-md, ds-gap-lg)",
+      "NO custom ds-btn-* classes on Syncfusion buttons - use e-primary, e-success, etc."
+    ]
+  },
+  "utilityClasses": {
+    "description": "Utility classes (ds-*) for custom HTML elements and layout. Syncfusion components use native classes (e-primary, e-success, etc.) and are automatically themed.",
+    "prefix": "ds-",
+    "examples": {
+      "spacing": {
+        "ds-p-sm": "padding: 16px (spacing.sm)",
+        "ds-p-md": "padding: 24px (spacing.md)",
+        "ds-p-lg": "padding: 32px (spacing.lg)",
+        "ds-m-sm": "margin: 16px",
+        "ds-m-md": "margin: 24px",
+        "ds-gap-xs": "gap: 8px",
+        "ds-gap-sm": "gap: 16px",
+        "ds-gap-md": "gap: 24px"
+      },
+      "colors": {
+        "ds-bg-primary": "background-color: #3B82F6 (colorTokens.primary)",
+        "ds-bg-positive": "background-color: #16A34A (colorTokens.positive)",
+        "ds-text-warning": "color: #EAB308 (colorTokens.warning)",
+        "ds-text-negative": "color: #DC2626 (colorTokens.negative)",
+        "ds-border-primary": "border-color: #3B82F6"
+      },
+      "layout": {
+        "ds-flex": "display: flex",
+        "ds-flex-row": "flex-direction: row",
+        "ds-flex-col": "flex-direction: column",
+        "ds-items-center": "align-items: center",
+        "ds-justify-between": "justify-content: space-between",
+        "ds-grid": "display: grid",
+        "ds-grid-cols-2": "grid-template-columns: repeat(2, 1fr)",
+        "ds-grid-cols-4": "grid-template-columns: repeat(4, 1fr)",
+        "ds-grid-cols-12": "grid-template-columns: repeat(12, 1fr)"
+      },
+      "sizing": {
+        "ds-w-full": "width: 100%",
+        "ds-h-full": "height: 100%",
+        "ds-icon-sm": "width: 16px; height: 16px",
+        "ds-icon-md": "width: 24px; height: 24px",
+        "ds-icon-lg": "width: 32px; height: 32px"
+      },
+      "responsive": {
+        "ds-grid-cols-md-6": "@media (min-width: 960px): grid-template-columns: repeat(6, 1fr)",
+        "ds-grid-cols-sm-4": "@media (min-width: 600px): grid-template-columns: repeat(4, 1fr)"
+      }
+    },
+    "cssVariables": {
+      "description": "CSS custom properties for dynamic theming",
+      "examples": {
+        "--ds-color-primary": "#3B82F6",
+        "--ds-color-positive": "#16A34A",
+        "--ds-color-warning": "#EAB308",
+        "--ds-spacing-sm": "16px",
+        "--ds-spacing-md": "24px"
+      }
+    }
+  },
+  "componentStyling": {
+    "ButtonComponent": {
+      "component": "@syncfusion/ej2-react-buttons",
+      "props": {
+        "cssClass": "Use Syncfusion native classes: 'e-primary', 'e-success', 'e-warning', 'e-danger'. Add spacing utilities if needed: 'e-primary ds-p-sm'",
+        "isPrimary": "boolean - Use for primary actions",
+        "disabled": "boolean"
+      },
+      "customClasses": {
+        "e-primary": "Primary button with Hitachi primary color (automatically themed)",
+        "e-success": "Success button with Hitachi positive color",
+        "e-warning": "Warning button with Hitachi warning color",
+        "e-danger": "Danger button with Hitachi negative color",
+        "e-info": "Info button with Hitachi info color"
+      },
+      "example": "<ButtonComponent cssClass='e-primary'>Save</ButtonComponent>"
+    },
+    "GridComponent": {
+      "component": "@syncfusion/ej2-react-grids",
+      "props": {
+        "cssClass": "Optional utility classes for spacing, no styling classes needed - grid is automatically themed",
+        "dataSource": "Array of data",
+        "allowPaging": "boolean",
+        "allowSorting": "boolean"
+      },
+      "customClasses": {},
+      "example": "<GridComponent dataSource={data} allowPaging={true} allowSorting={true}><Inject services={[Page, Sort]} /></GridComponent>"
+    },
+    "TextBoxComponent": {
+      "component": "@syncfusion/ej2-react-inputs",
+      "props": {
+        "cssClass": "Optional utility classes for spacing - input is automatically themed",
+        "placeholder": "string",
+        "floatLabelType": "'Auto' | 'Always' | 'Never'"
+      },
+      "customClasses": {},
+      "example": "<TextBoxComponent placeholder='Enter name' floatLabelType='Auto' />"
+    },
+    "Card": {
+      "element": "div",
+      "description": "Use div with custom card classes instead of Hitachi HvCard",
+      "customClasses": {
+        "ds-card": "Base card style with container background",
+        "ds-card-primary": "Card with primary border accent",
+        "ds-card-warning": "Card with warning border accent",
+        "ds-card-elevated": "Card with shadow elevation"
+      },
+      "example": "<div className='ds-card ds-p-md ds-card-primary'>{children}</div>"
+    },
+    "Typography": {
+      "elements": ["h1", "h2", "h3", "h4", "p", "span"],
+      "customClasses": {
+        "ds-text-title1": "Largest heading (32px)",
+        "ds-text-title2": "Major heading (24px)",
+        "ds-text-title3": "Section heading (20px)",
+        "ds-text-body": "Body text (16px)",
+        "ds-text-caption": "Small text (12px)"
+      },
+      "example": "<h2 className='ds-text-title2 ds-text-primary'>Dashboard</h2>"
+    }
+  },
+  "codeGenerationRules": {
+    "dataFetching": {
+      "required": true,
+      "pattern": "useState + useEffect + fetch",
+      "errorHandling": "try/catch with loading/error/data states",
+      "apiEndpoint": "/api/data/query",
+      "prohibitions": ["NO props for data", "NO hardcoded data"]
+    },
+    "styling": {
+      "required": "Use Syncfusion native classes (e-primary, e-success, e-warning, e-danger) - components are automatically themed",
+      "syncfusionComponents": "Syncfusion components inherit Hitachi colors via CSS variable overrides - no custom cssClass needed for theming",
+      "utilityClasses": "For spacing and layout on custom elements, use ds-* utility classes (ds-p-md, ds-flex, ds-gap-sm)",
+      "prohibitions": [
+        "NO Hitachi Vantara UI Kit components or imports",
+        "NO inline style prop with hex colors",
+        "NO <style> tags inside components",
+        "NO raw hex colors (use CSS variables: var(--ds-color-primary))",
+        "NO custom ds-btn-* classes (use e-primary, e-success, etc.)",
+        "NO hardcoded px values (use ds-p-sm, ds-m-md classes)"
+      ],
+      "enforcement": "MUST use Syncfusion components with native classes (e-primary, e-success, etc.) - they automatically inherit Hitachi theme"
+    },
+    "layout": {
+      "required": "Use div elements with ds-grid or ds-flex custom classes",
+      "responsive": "MUST provide responsive classes (ds-grid-cols-md-6, ds-grid-cols-sm-4)",
+      "prohibitions": [
+        "NO Hitachi layout components (HvGrid, HvContainer, HvSimpleGrid)",
+        "NO inline grid/flex styles (use ds-grid, ds-flex classes)"
+      ]
+    },
+    "colorUsage": {
+      "semantic": "Use design system color classes (ds-bg-primary, ds-text-positive, ds-border-warning)",
+      "cssVariables": "Can use CSS variables: var(--ds-color-primary), var(--ds-color-warning)",
+      "prohibitions": [
+        "NO #hex codes directly in code",
+        "NO rgb() values",
+        "NO Hitachi theme.colors access",
+        "NO Hitachi color prop values"
+      ],
+      "access": "Use ds- prefixed color classes or CSS variables only"
+    },
+    "accessibility": {
+      "required": ["WCAG 2.1 AA compliant", "Proper ARIA labels", "Keyboard navigation"],
+      "colorContrast": "Ensure sufficient contrast ratios"
+    }
+  },
+  "validationRules": {
+    "colorValidation": {
+      "allowed": [
+        "primary", "primaryDeep", "primaryStrong", "primarySubtle", "primaryDimmed",
+        "positive", "positiveDeep", "positiveStrong", "positiveDimmed", "positiveSubtle", "positiveBorder",
+        "warning", "warningDeep", "warningStrong", "warningDimmed", "warningSubtle", "warningBorder",
+        "negative", "negativeDeep", "negativeStrong", "negativeDimmed", "negativeSubtle", "negativeBorder",
+        "info", "infoDeep", "infoStrong", "infoDimmed", "infoSubtle", "infoBorder",
+        "accent", "accentDeep", "accentStrong", "accentSubtle", "accentDimmed", "accentBorder",
+        "text", "textSubtle", "textDisabled", "textDimmed", "textLight", "textDark",
+        "bgPage", "bgContainer", "bgPageSecondary", "bgContainerSecondary", "bgHover", "bgDisabled", "bgOverlay",
+        "border", "borderSubtle", "borderStrong", "borderDisabled"
+      ],
+      "pattern": "^(primary|positive|warning|negative|info|accent|text|bg|border)"
+    },
+    "spacingValidation": {
+      "allowed": ["xxs", "xs", "sm", "md", "lg", "xl"],
+      "pattern": "^(p|m|gap)-(xxs|xs|sm|md|lg|xl)$"
+    },
+    "breakpointValidation": {
+      "allowed": ["xs", "sm", "md", "lg", "xl"],
+      "pattern": "^(xs|sm|md|lg|xl):"
+    }
+  }
+}

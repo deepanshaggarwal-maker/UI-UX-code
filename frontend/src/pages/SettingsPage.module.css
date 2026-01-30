@@ -1,0 +1,77 @@
+.container {
+  padding: 2rem;
+}
+
+.loading {
+  padding: 2rem;
+  color: rgb(var(--color-sf-on-surface-variant));
+}
+
+.configSection {
+  margin-top: 2rem;
+  max-width: 600px;
+}
+
+.currentConfig {
+  background: rgb(var(--color-sf-surface-variant));
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.currentConfig p {
+  color: rgb(var(--color-sf-on-surface-variant));
+  margin: 0.5rem 0;
+}
+
+.currentConfig strong {
+  color: rgb(var(--color-sf-on-surface));
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.providerButton {
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  border: 1px solid rgb(var(--color-sf-outline));
+  background: rgb(var(--color-sf-surface));
+  color: rgb(var(--color-sf-on-surface));
+  cursor: pointer;
+  font-weight: normal;
+  transition: all 0.2s ease;
+}
+
+.providerButton:hover {
+  background: rgba(var(--color-sf-primary), 0.08);
+}
+
+.providerButton.active {
+  border: 2px solid rgb(var(--color-sf-primary));
+  background: rgba(var(--color-sf-primary), 0.12);
+  color: rgb(var(--color-sf-primary));
+  font-weight: bold;
+}
+
+.noteBox {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: rgba(var(--color-sf-warning), 0.12);
+  border-radius: 4px;
+  border: 1px solid rgb(var(--color-sf-warning));
+  color: rgb(var(--color-sf-on-surface));
+}
+
+.noteBox strong {
+  color: rgb(var(--color-sf-warning));
+}
+
+.noteBox ul {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  color: rgb(var(--color-sf-on-surface-variant));
+}

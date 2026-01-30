@@ -1,0 +1,53 @@
+/**
+ * FigmaRefForm Styles
+ * Uses Syncfusion CSS variables and classes where possible
+ */
+
+.formContainer {
+  margin-bottom: 1.5rem;
+}
+
+.header {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.description {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  color: rgb(var(--color-sf-on-surface-variant));
+}
+
+.errorSection {
+  padding: 0.75rem;
+  background-color: rgba(var(--color-sf-error), 0.12);
+  border-radius: 4px;
+  border: 1px solid rgb(var(--color-sf-error));
+  margin-bottom: 1rem;
+}
+
+.errorText {
+  color: rgb(var(--color-sf-error));
+  font-size: 0.875rem;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.infoBox {
+  padding: 0.75rem;
+  background-color: rgba(var(--color-sf-info), 0.12);
+  border-radius: 4px;
+  border: 1px solid rgb(var(--color-sf-info));
+  margin-top: 1rem;
+}
+
+.infoText {
+  margin: 0;
+  font-size: 0.75rem;
+  color: rgb(var(--color-sf-info));
+}

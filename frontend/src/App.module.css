@@ -1,0 +1,17 @@
+/* App component styles using Syncfusion Material3 CSS variables */
+
+.appContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.logo {
+  height: 24px;
+  width: auto;
+}
+
+:global(.e-dark-mode) .logo {
+  filter: invert(1);
+}

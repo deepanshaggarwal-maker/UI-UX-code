@@ -1,0 +1,609 @@
+/**
+ * Hitachi Design System for Syncfusion Material 3
+ * 
+ * Material 3 uses RGB-based CSS variables with native theming support.
+ * This dramatically reduces the need for custom overrides and !important flags.
+ * 
+ * Material 3 Theme Variables:
+ * - Uses RGB format: --color-sf-primary: R, G, B
+ * - Dark mode via .e-dark-mode class on body element
+ * - Native support for: primary, success, error, warning, info
+ * 
+ * CRITICAL: This file MUST be imported AFTER Syncfusion's material3.css files.
+ */
+
+/* ============================================
+   MATERIAL 3 VARIABLES - Light Theme (Default)
+   ============================================ */
+
+:root {
+  /* Hitachi Primary (Blue) - #2064B4 = rgb(32, 100, 180) */
+  --color-sf-primary: 32, 100, 180;
+  --color-sf-primary-dark: 23, 117, 224;
+  --color-sf-primary-container: 32, 100, 180;
+  --color-sf-on-primary: 255, 255, 255;
+  --color-sf-on-primary-container: 255, 255, 255;
+  
+  /* Secondary colors (using Hitachi primary subtle for secondary) */
+  --color-sf-secondary: 23, 117, 224; /* primary-deep */
+  --color-sf-secondary-container: 23, 117, 224;
+  --color-sf-on-secondary: 255, 255, 255;
+  --color-sf-on-secondary-container: 255, 255, 255;
+  
+  /* Tertiary colors (using Hitachi info) */
+  --color-sf-tertiary: 77, 138, 192;
+  --color-sf-tertiary-container: 77, 138, 192;
+  --color-sf-on-tertiary: 255, 255, 255;
+  --color-sf-on-tertiary-container: 255, 255, 255;
+  
+  /* Hitachi Positive (Green) - #478B1A = rgb(71, 139, 26) */
+  --color-sf-success: 71, 139, 26;
+  --color-sf-success-dark: 34, 122, 16;
+  --color-sf-success-container: 71, 139, 26;
+  --color-sf-on-success: 255, 255, 255;
+  --color-sf-on-success-container: 255, 255, 255;
+  
+  /* Hitachi Warning (Yellow) - #F9C846 = rgb(249, 200, 70) */
+  --color-sf-warning: 249, 200, 70;
+  --color-sf-warning-dark: 242, 124, 39;
+  --color-sf-warning-container: 249, 200, 70;
+  --color-sf-on-warning: 65, 65, 65; /* Dark text on yellow background */
+  --color-sf-on-warning-container: 65, 65, 65;
+  
+  /* Hitachi Negative (Red) - #D43136 = rgb(212, 49, 54) */
+  --color-sf-error: 212, 49, 54;
+  --color-sf-error-dark: 180, 27, 58;
+  --color-sf-error-container: 212, 49, 54;
+  --color-sf-on-error: 255, 255, 255;
+  --color-sf-on-error-container: 255, 255, 255;
+  
+  /* Hitachi Info (Blue) */
+  --color-sf-info: 77, 138, 192;
+  --color-sf-info-container: 77, 138, 192;
+  --color-sf-on-info: 255, 255, 255;
+  --color-sf-on-info-container: 255, 255, 255;
+  
+  /* Surface & Background colors */
+  --color-sf-surface: 251, 252, 252; /* #FBFCFC - Hitachi bgContainer */
+  --color-sf-surface-variant: 232, 232, 232; /* #E8E8E8 - Hitachi bgPageSecondary */
+  --color-sf-on-surface: 65, 65, 65; /* #414141 - Hitachi text */
+  --color-sf-on-surface-variant: 108, 107, 107; /* #6C6B6B - Hitachi textSubtle */
+  --color-sf-background: 244, 245, 245; /* #F4F5F5 - Hitachi bgPage */
+  --color-sf-on-background: 65, 65, 65; /* #414141 - Hitachi text */
+  
+  /* Outline & Border colors */
+  --color-sf-outline: 204, 206, 208; /* #CCCED0 - Hitachi border */
+  --color-sf-outline-variant: 232, 232, 232; /* #E8E8E8 - Hitachi borderSubtle */
+  
+  /* Inverse colors (for badges, chips on dark backgrounds) */
+  --color-sf-inverse-surface: 49, 49, 49; /* Dark gray */
+  --color-sf-inverse-on-surface: 255, 255, 255;
+  --color-sf-inverse-primary: 99, 159, 227; /* Lighter blue */
+  
+  /* Utility colors */
+  --color-sf-shadow: 0, 0, 0;
+  --color-sf-scrim: 0, 0, 0;
+  
+  /* Custom Design System Variables (maintaining for backwards compatibility) */
+  --ds-color-primary: #2064B4;
+  --ds-color-primary-deep: #1775E0;
+  --ds-color-primary-strong: #1775E0;
+  --ds-color-primary-subtle: #1775E019;
+  
+  --ds-color-positive: #478B1A;
+  --ds-color-positive-deep: #227A10;
+  --ds-color-positive-strong: #709C27;
+  --ds-color-positive-subtle: #D7E6CF;
+  
+  --ds-color-warning: #F9C846;
+  --ds-color-warning-deep: #F27C27;
+  --ds-color-warning-strong: #F8AC39;
+  --ds-color-warning-subtle: #FBF2D8;
+  
+  --ds-color-negative: #D43136;
+  --ds-color-negative-deep: #B41B3A;
+  --ds-color-negative-strong: #ED4747;
+  --ds-color-negative-subtle: #F4D3D4;
+  
+  --ds-color-info: #4D8AC0;
+  --ds-color-info-subtle: #D8E6F1;
+  
+  /* Text Colors */
+  --ds-color-text: #414141;
+  --ds-color-text-subtle: #6C6B6B;
+  --ds-color-text-disabled: #999999;
+  --ds-color-text-light: #FBFCFC;
+  
+  /* Background Colors */
+  --ds-color-bg-page: #F4F5F5;
+  --ds-color-bg-container: #FBFCFC;
+  --ds-color-bg-secondary: #E8E8E8;
+  --ds-color-bg-hover: #1775E019;
+  --ds-color-bg-disabled: #E8E8E8;
+  
+  /* Border Colors */
+  --ds-color-border: #CCCED0;
+  --ds-color-border-subtle: #E8E8E8;
+  --ds-color-border-strong: #6C6B6B;
+  
+  /* Spacing (8px grid) */
+  --ds-spacing-xs: 8px;
+  --ds-spacing-sm: 16px;
+  --ds-spacing-md: 24px;
+  --ds-spacing-lg: 32px;
+  --ds-spacing-xl: 40px;
+}
+
+/* ============================================
+   MATERIAL 3 VARIABLES - Dark Theme
+   ============================================ */
+
+body.e-dark-mode {
+  /* Hitachi Primary (Lighter Blue) - #639FE3 = rgb(99, 159, 227) */
+  --color-sf-primary: 99, 159, 227;
+  --color-sf-primary-dark: 130, 178, 232;
+  --color-sf-primary-container: 99, 159, 227;
+  --color-sf-on-primary: 0, 0, 0; /* Black text on light blue */
+  --color-sf-on-primary-container: 255, 255, 255;
+  
+  /* Secondary colors (using Hitachi primary-deep for dark mode) */
+  --color-sf-secondary: 130, 178, 232;
+  --color-sf-secondary-container: 130, 178, 232;
+  --color-sf-on-secondary: 0, 0, 0;
+  --color-sf-on-secondary-container: 255, 255, 255;
+  
+  /* Tertiary colors (using Hitachi info for dark mode) */
+  --color-sf-tertiary: 126, 186, 214;
+  --color-sf-tertiary-container: 126, 186, 214;
+  --color-sf-on-tertiary: 0, 0, 0;
+  --color-sf-on-tertiary-container: 255, 255, 255;
+  
+  /* Hitachi Positive (Lighter Green) - #84D930 = rgb(132, 217, 48) */
+  --color-sf-success: 132, 217, 48;
+  --color-sf-success-dark: 99, 166, 33;
+  --color-sf-success-container: 132, 217, 48;
+  --color-sf-on-success: 0, 0, 0;
+  --color-sf-on-success-container: 0, 0, 0;
+  
+  /* Hitachi Warning (Orange) - #E68C17 = rgb(230, 140, 23) */
+  --color-sf-warning: 230, 140, 23;
+  --color-sf-warning-dark: 254, 107, 81;
+  --color-sf-warning-container: 230, 140, 23;
+  --color-sf-on-warning: 0, 0, 0;
+  --color-sf-on-warning-container: 0, 0, 0;
+  
+  /* Hitachi Negative (Red) - #FF5E6C = rgb(255, 94, 108) */
+  --color-sf-error: 255, 94, 108;
+  --color-sf-error-dark: 217, 39, 80;
+  --color-sf-error-container: 255, 94, 108;
+  --color-sf-on-error: 0, 0, 0;
+  --color-sf-on-error-container: 0, 0, 0;
+  
+  /* Hitachi Info (Blue) - #7EBAD6 = rgb(126, 186, 214) */
+  --color-sf-info: 126, 186, 214;
+  --color-sf-info-container: 126, 186, 214;
+  --color-sf-on-info: 0, 0, 0;
+  --color-sf-on-info-container: 0, 0, 0;
+  
+  /* Surface & Background colors (dark theme) */
+  --color-sf-surface: 49, 49, 49; /* #313131 - Hitachi bgContainer */
+  --color-sf-surface-variant: 31, 31, 31; /* #1F1F1F - Hitachi bgPageSecondary */
+  --color-sf-on-surface: 204, 204, 204; /* #CCCCCC - Hitachi text */
+  --color-sf-on-surface-variant: 154, 153, 153; /* #9A9999 - Hitachi textSubtle */
+  --color-sf-background: 40, 40, 40; /* #282828 - Hitachi bgPage */
+  --color-sf-on-background: 204, 204, 204; /* #CCCCCC - Hitachi text */
+  
+  /* Outline & Border colors (dark theme) */
+  --color-sf-outline: 75, 75, 75; /* #4B4B4B */
+  --color-sf-outline-variant: 31, 31, 31; /* #1F1F1F */
+  
+  /* Inverse colors (for light elements on dark backgrounds) */
+  --color-sf-inverse-surface: 255, 255, 255;
+  --color-sf-inverse-on-surface: 0, 0, 0;
+  --color-sf-inverse-primary: 32, 100, 180; /* Original Hitachi blue */
+  
+  /* Utility colors */
+  --color-sf-shadow: 0, 0, 0;
+  --color-sf-scrim: 0, 0, 0;
+  
+  /* Custom Design System Variables (maintaining for backwards compatibility) */
+  --ds-color-primary: #639FE3;
+  --ds-color-primary-deep: #82B2E8;
+  --ds-color-primary-strong: #82B2E8;
+  --ds-color-primary-subtle: #82B2E84C;
+  
+  --ds-color-positive: #84D930;
+  --ds-color-positive-deep: #63A621;
+  --ds-color-positive-strong: #70BF21;
+  --ds-color-positive-subtle: #D7E6CF;
+  
+  --ds-color-warning: #E68C17;
+  --ds-color-warning-deep: #FE6B51;
+  --ds-color-warning-strong: #F57B36;
+  --ds-color-warning-subtle: #FBF2D8;
+  
+  --ds-color-negative: #FF5E6C;
+  --ds-color-negative-deep: #D92750;
+  --ds-color-negative-strong: #EC3D57;
+  --ds-color-negative-subtle: #F4D3D4;
+  
+  --ds-color-info: #7EBAD6;
+  --ds-color-info-subtle: #D8E6F1;
+  
+  /* Text Colors */
+  --ds-color-text: #CCCCCC;
+  --ds-color-text-subtle: #9A9999;
+  --ds-color-text-disabled: #656565;
+  --ds-color-text-light: #FBFCFC;
+  
+  /* Background Colors */
+  --ds-color-bg-page: #282828;
+  --ds-color-bg-container: #313131;
+  --ds-color-bg-secondary: #1F1F1F;
+  --ds-color-bg-hover: #82B2E84C;
+  --ds-color-bg-disabled: #1F1F1F;
+  
+  /* Border Colors */
+  --ds-color-border: #4B4B4B;
+  --ds-color-border-subtle: #1F1F1F;
+  --ds-color-border-strong: #6C6B6B;
+}
+
+/* ============================================
+   MATERIAL 3 INTEGRATION NOTES
+   ============================================
+   
+   Material 3 provides native theming via CSS variables:
+   - Buttons automatically use --color-sf-primary, --color-sf-success, etc.
+   - Dark mode switches automatically with .e-dark-mode class
+   - Most components no longer need !important overrides
+   
+   The variables above will be used by Material 3's native styling.
+   Only add custom overrides below if Material 3's defaults don't work.
+   
+   ============================================ */
+
+/* ============================================
+   MINIMAL OVERRIDES (Test if needed)
+   ============================================ */
+
+/* 
+ * Material 3 Theme Integration:
+ * The CSS variables defined above (--color-sf-primary, etc.) are automatically
+ * used by Material 3's native styling for buttons, inputs, grids, and other components.
+ * 
+ * The extensive overrides from the legacy Material theme have been removed.
+ * Add back specific overrides below ONLY if Material 3's defaults don't match
+ * the Hitachi Design System.
+ * 
+ * Test the application first - Material 3 should handle most styling automatically.
+ */
+
+/* Ensure body text uses design system colors */
+body,
+.e-control,
+.e-lib {
+  color: var(--ds-color-text);
+}
+
+/* Grid rows - keep if alternating row colors needed */
+.e-grid .e-row,
+.e-grid .e-rowcell {
+  background-color: var(--ds-color-bg-container) !important;
+  color: var(--ds-color-text) !important;
+}
+
+.e-grid .e-altrow,
+.e-grid .e-altrow .e-rowcell {
+  background-color: var(--ds-color-bg-secondary) !important;
+  color: var(--ds-color-text) !important;
+}
+
+/* Filter bar - keep if needed */
+.e-grid .e-filterbarcell {
+  background-color: var(--ds-color-bg-container) !important;
+  background-image: none !important;
+}
+
+/* Pagination container - keep if needed */
+.e-pagercontainer {
+  background-color: var(--ds-color-bg-container) !important;
+}
+
+/* Pagination active item - ensure proper contrast on primary blue background */
+.e-pager .e-currentitem,
+.e-pager .e-currentitem:hover {
+  background: rgb(var(--color-sf-primary-container)) !important;
+  color: rgb(var(--color-sf-on-primary-container)) !important;
+  border-radius: 4px;
+  opacity: 1;
+}
+
+/* Toolbar - keep if needed */
+.e-toolbar .e-toolbar-items {
+  background-color: var(--ds-color-bg-container) !important;
+}
+
+/* Grid & Popup Icons - improve contrast */
+.e-grid .e-icons:not(.e-btn-icon, .e-check),
+.e-grid-popup .e-icons:not(.e-btn-icon, .e-check) {
+  color: rgb(var(--color-sf-on-surface)) !important;
+}
+
+/* Button Icons - ensure maximum contrast on colored backgrounds */
+.e-btn .e-btn-icon,
+.e-btn .e-icons {
+  color: inherit !important;
+}
+
+/* Primary button icons - white on blue */
+.e-btn.e-primary .e-btn-icon,
+.e-btn.e-primary .e-icons {
+  color: rgb(var(--color-sf-on-primary)) !important;
+}
+
+/* Success button icons - white on green */
+.e-btn.e-success .e-btn-icon,
+.e-btn.e-success .e-icons {
+  color: rgb(var(--color-sf-on-success)) !important;
+}
+
+/* Warning button icons - dark on yellow */
+.e-btn.e-warning .e-btn-icon,
+.e-btn.e-warning .e-icons {
+  color: rgb(var(--color-sf-on-warning)) !important;
+}
+
+/* Error/Danger button icons - white on red */
+.e-btn.e-danger .e-btn-icon,
+.e-btn.e-danger .e-icons {
+  color: rgb(var(--color-sf-on-error)) !important;
+}
+
+/* Info button icons - white on blue */
+.e-btn.e-info .e-btn-icon,
+.e-btn.e-info .e-icons {
+  color: rgb(var(--color-sf-on-info)) !important;
+}
+
+/* ============================================
+   CHART OVERRIDES - Hitachi Colors
+   ============================================ */
+
+/* Chart text elements - use proper surface text color */
+.e-chart text,
+.e-chart tspan,
+[id*="chart"] text,
+[id*="Chart"] text {
+  fill: rgb(var(--color-sf-on-surface)) !important;
+}
+
+/* Chart axis lines and grid lines */
+.e-chart line,
+[id*="chart"] line,
+[id*="Chart"] line {
+  stroke: rgb(var(--color-sf-outline)) !important;
+}
+
+/* Chart series fills - override with Hitachi palette */
+.e-chart [id*="Series_0"] {
+  fill: rgb(var(--color-sf-primary)) !important;
+  stroke: rgb(var(--color-sf-primary)) !important;
+}
+
+.e-chart [id*="Series_1"] {
+  fill: rgb(var(--color-sf-success)) !important;
+  stroke: rgb(var(--color-sf-success)) !important;
+}
+
+.e-chart [id*="Series_2"] {
+  fill: rgb(var(--color-sf-warning)) !important;
+  stroke: rgb(var(--color-sf-warning)) !important;
+}
+
+.e-chart [id*="Series_3"] {
+  fill: rgb(var(--color-sf-error)) !important;
+  stroke: rgb(var(--color-sf-error)) !important;
+}
+
+.e-chart [id*="Series_4"] {
+  fill: rgb(var(--color-sf-info)) !important;
+  stroke: rgb(var(--color-sf-info)) !important;
+}
+
+.e-chart [id*="Series_5"] {
+  fill: rgb(var(--color-sf-secondary)) !important;
+  stroke: rgb(var(--color-sf-secondary)) !important;
+}
+
+/* Chart legend text */
+.e-chart .e-legend-text,
+[id*="chart"] [id*="legend"] text,
+[id*="Chart"] [id*="Legend"] text {
+  fill: rgb(var(--color-sf-on-surface)) !important;
+}
+
+/* Chart tooltip */
+.e-chart-tooltip,
+.e-tooltip-wrap {
+  background: rgb(var(--color-sf-surface)) !important;
+  color: rgb(var(--color-sf-on-surface)) !important;
+  border-color: rgb(var(--color-sf-outline)) !important;
+}
+
+/* ============================================
+   LEGACY OVERRIDES REMOVED
+   ============================================
+   
+   The following sections were removed as Material 3 handles them natively:
+   - Button overrides (primary, success, warning, danger, info, outline)
+   - Input/textbox styling
+   - Dropdown styling
+   - Dialog styling
+   - Calendar/DatePicker styling
+   - Checkbox/Radio styling
+   - Switch styling
+   - Slider styling
+   - Progress bar styling
+   - Tab styling
+   - Accordion styling
+   - Tooltip styling
+   - Badge styling
+   - Chip styling
+   - Avatar styling
+   - Card styling
+   
+   If any component doesn't match the Hitachi Design System after testing,
+   add specific overrides above with a comment explaining why.
+   
+   ============================================ */
+
+/* ============================================
+   UTILITY CLASSES (Keep for convenience)
+   ============================================ */
+
+/* Spacing */
+.ds-p-xs { padding: var(--ds-spacing-xs); }
+.ds-p-sm { padding: var(--ds-spacing-sm); }
+.ds-p-md { padding: var(--ds-spacing-md); }
+.ds-p-lg { padding: var(--ds-spacing-lg); }
+
+.ds-m-xs { margin: var(--ds-spacing-xs); }
+.ds-m-sm { margin: var(--ds-spacing-sm); }
+.ds-m-md { margin: var(--ds-spacing-md); }
+.ds-m-lg { margin: var(--ds-spacing-lg); }
+
+/* Layout */
+.ds-flex { display: flex; }
+.ds-flex-col { flex-direction: column; }
+.ds-justify-between { justify-content: space-between; }
+.ds-justify-center { justify-content: center; }
+.ds-align-center { align-items: center; }
+.ds-gap-xs { gap: var(--ds-spacing-xs); }
+.ds-gap-sm { gap: var(--ds-spacing-sm); }
+.ds-gap-md { gap: var(--ds-spacing-md); }
+
+/* Backgrounds */
+.ds-bg-primary { background-color: var(--ds-color-primary); color: white; }
+.ds-bg-container { background-color: var(--ds-color-bg-container); }
+.ds-bg-page { background-color: var(--ds-color-bg-page); }
+
+/* Text */
+.ds-text-primary { color: var(--ds-color-primary); }
+.ds-text-positive { color: var(--ds-color-positive); }
+.ds-text-warning { color: var(--ds-color-warning); }
+.ds-text-negative { color: var(--ds-color-negative); }
+.ds-text-white { color: white; }
+.ds-text-dark { color: var(--ds-color-text); }
+
+/* Borders */
+.ds-border { border: 1px solid var(--ds-color-border); }
+.ds-border-subtle { border-color: var(--ds-color-border-subtle); }
+.ds-border-b { border-bottom: 1px solid var(--ds-color-border); }
+.ds-border-l { border-left: 1px solid var(--ds-color-border); }
+
+/* Sizing */
+.ds-min-h-screen { min-height: 100vh; }
+.ds-mx-auto { margin-left: auto; margin-right: auto; }
+
+/* ============================================
+   Responsive Container System
+   Based on breakpoints: xs(0), sm(600), md(960), lg(1270), xl(1920)
+   ============================================ */
+
+.ds-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* sm: 600px+ - 8 columns, 16px gutters */
+@media (min-width: 600px) {
+  .ds-container {
+    max-width: 600px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* md: 960px+ - 12 columns, 32px gutters */
+@media (min-width: 960px) {
+  .ds-container {
+    max-width: 960px;
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+/* lg: 1270px+ - 12 columns, 32px gutters */
+@media (min-width: 1270px) {
+  .ds-container {
+    max-width: 1270px;
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+/* xl: 1920px+ - 12 columns, 32px gutters */
+@media (min-width: 1920px) {
+  .ds-container {
+    max-width: 1920px;
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+/* Fluid container - expands to full width at all breakpoints */
+.ds-container-fluid {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media (min-width: 960px) {
+  .ds-container-fluid {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+/* Fixed-size containers - cap at specific breakpoint widths */
+.ds-container-sm { max-width: 600px !important; }
+.ds-container-md { max-width: 960px !important; }
+.ds-container-lg { max-width: 1270px !important; }
+.ds-container-xl { max-width: 1920px !important; }
+
+/* Text Sizes */
+.ds-text-xl { font-size: 1.5rem; font-weight: 600; }
+.ds-text-lg { font-size: 1.25rem; }
+.ds-text-sm { font-size: 0.875rem; }
+
+/* Misc */
+.ds-rounded { border-radius: 4px; }
+.ds-transition { transition: all 0.2s ease; }
+.ds-font-bold { font-weight: 600; }
+.hover\:ds-bg-hover:hover { background-color: var(--ds-color-bg-hover); }
+
+/* ============================================
+   Global Link Styles
+   ============================================ */
+
+a {
+  cursor: pointer;
+  text-decoration: underline;
+  color: rgb(var(--color-sf-primary));
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: rgba(var(--color-sf-primary), 0.8);
+}
+
+a:visited {
+  color: rgb(var(--color-sf-primary));
+}
+

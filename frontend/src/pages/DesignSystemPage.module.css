@@ -1,0 +1,375 @@
+/* DesignSystemPage styles using Syncfusion Material3 CSS variables */
+
+/* Loading & Error States */
+.loadingContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.textCenter {
+  text-align: center;
+}
+
+.loadingText {
+  font-size: 1.125rem;
+  color: var(--color-sf-on-surface);
+}
+
+.errorText {
+  font-size: 1.125rem;
+  color: var(--color-sf-error);
+}
+
+.retryButton {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--color-sf-primary);
+  color: var(--color-sf-on-primary);
+  border: none;
+  border-radius: var(--border-radius, 4px);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.retryButton:hover {
+  background-color: var(--color-sf-primary-dark, #1565c0);
+}
+
+/* Page Layout */
+.pageContainer {
+  min-height: 100vh;
+  background-color: var(--color-sf-bg-alt);
+  padding: 1.5rem;
+}
+
+.contentWrapper {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+/* Header Card */
+.headerCard {
+  background-color: var(--color-sf-surface);
+  box-shadow: var(--shadow-sm, 0 1px 2px 0 rgba(0, 0, 0, 0.05));
+  border-radius: var(--border-radius, 4px);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerInfo {
+  flex: 1;
+}
+
+.pageTitle {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--color-sf-on-surface);
+  margin: 0;
+}
+
+.pageDescription {
+  color: var(--color-sf-on-surface-variant);
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+
+.versionInfo {
+  font-size: 0.875rem;
+  color: var(--color-sf-on-surface-variant);
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  opacity: 0.8;
+}
+
+/* Button Group */
+.buttonGroup {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.primaryButton {
+  padding: 0.5rem 1rem;
+  background-color: var(--color-sf-primary);
+  color: var(--color-sf-on-primary);
+  border: none;
+  border-radius: var(--border-radius, 4px);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.primaryButton:hover {
+  background-color: var(--color-sf-primary-dark, #1565c0);
+}
+
+.secondaryButton {
+  padding: 0.5rem 1rem;
+  background-color: var(--color-sf-surface-variant);
+  color: var(--color-sf-on-surface);
+  border: none;
+  border-radius: var(--border-radius, 4px);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.secondaryButton:hover {
+  background-color: var(--color-sf-border);
+}
+
+.successButton {
+  padding: 0.5rem 1rem;
+  background-color: var(--color-sf-success);
+  color: var(--color-sf-on-primary);
+  border: none;
+  border-radius: var(--border-radius, 4px);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.successButton:hover {
+  background-color: var(--color-sf-success-dark, #2e7d32);
+}
+
+.successButton:disabled,
+.secondaryButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Overview Cards Grid */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .cardsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cardsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Individual Card */
+.card {
+  background-color: var(--color-sf-surface);
+  box-shadow: var(--shadow-sm, 0 1px 2px 0 rgba(0, 0, 0, 0.05));
+  border-radius: var(--border-radius, 4px);
+  padding: 1.5rem;
+}
+
+.cardTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-sf-on-surface);
+  margin: 0 0 1rem 0;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* List Items */
+.listItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.itemLabel {
+  color: var(--color-sf-on-surface);
+}
+
+.itemLabelCapitalize {
+  color: var(--color-sf-on-surface);
+  text-transform: capitalize;
+}
+
+.itemLabelMedium {
+  color: var(--color-sf-on-surface);
+  font-weight: 500;
+}
+
+.itemValue {
+  font-size: 0.875rem;
+  color: var(--color-sf-on-surface-variant);
+}
+
+.itemValueMono {
+  font-size: 0.875rem;
+  font-family: monospace;
+  color: var(--color-sf-on-surface-variant);
+}
+
+.itemValueMonoSmall {
+  font-size: 0.75rem;
+  font-family: monospace;
+  color: var(--color-sf-on-surface-variant);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+}
+
+/* Card Description */
+.cardDescription {
+  font-size: 0.875rem;
+  color: var(--color-sf-on-surface-variant);
+  margin-bottom: 0.75rem;
+}
+
+/* Breakpoints Item */
+.breakpointItem {
+  border-bottom: 1px solid var(--color-sf-border);
+  padding-bottom: 0.5rem;
+}
+
+.breakpointDetails {
+  font-size: 0.75rem;
+  color: var(--color-sf-on-surface-variant);
+  margin-top: 0.25rem;
+}
+
+/* Styling Approach Card */
+.stylingSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.stylingLabel {
+  font-size: 0.875rem;
+  color: var(--color-sf-on-surface-variant);
+}
+
+.stylingValue {
+  font-weight: 500;
+  color: var(--color-sf-on-surface);
+  margin: 0;
+}
+
+.prohibitionsText {
+  font-size: 0.75rem;
+  color: var(--color-sf-error);
+  margin-top: 0.25rem;
+}
+
+/* Code Generation Rules */
+.ruleItem {
+  display: flex;
+  align-items: center;
+}
+
+.ruleDot {
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: var(--color-sf-success);
+  border-radius: 50%;
+  margin-right: 0.5rem;
+}
+
+.ruleLabel {
+  font-size: 0.875rem;
+  color: var(--color-sf-on-surface);
+  text-transform: capitalize;
+}
+
+/* JSON Editor Section */
+.editorCard {
+  background-color: var(--color-sf-surface);
+  box-shadow: var(--shadow-sm, 0 1px 2px 0 rgba(0, 0, 0, 0.05));
+  border-radius: var(--border-radius, 4px);
+  padding: 1.5rem;
+}
+
+.editorTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-sf-on-surface);
+  margin: 0 0 1rem 0;
+}
+
+.editorWrapper {
+  position: relative;
+}
+
+.textareaReadOnly {
+  width: 100%;
+  height: 600px;
+  padding: 1rem;
+  font-family: monospace;
+  font-size: 0.875rem;
+  border: 1px solid var(--color-sf-border);
+  border-radius: var(--border-radius, 4px);
+  background-color: var(--color-sf-bg-alt);
+  color: var(--color-sf-on-surface);
+  resize: vertical;
+}
+
+.textareaEditable {
+  width: 100%;
+  height: 600px;
+  padding: 1rem;
+  font-family: monospace;
+  font-size: 0.875rem;
+  border: 1px solid var(--color-sf-primary);
+  border-radius: var(--border-radius, 4px);
+  background-color: var(--color-sf-surface);
+  color: var(--color-sf-on-surface);
+  resize: vertical;
+}
+
+.textareaEditable:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--color-sf-primary-light, rgba(25, 118, 210, 0.3));
+}
+
+.copyButtonWrapper {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+}
+
+.copyButton {
+  padding: 0.25rem 0.75rem;
+  background-color: var(--color-sf-surface-variant);
+  color: var(--color-sf-on-surface);
+  font-size: 0.875rem;
+  border: none;
+  border-radius: var(--border-radius, 4px);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.copyButton:hover {
+  background-color: var(--color-sf-border);
+}
+
+/* Warning Banner */
+.warningBanner {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: var(--color-sf-warning-container, #fff3e0);
+  border: 1px solid var(--color-sf-warning, #ff9800);
+  border-radius: var(--border-radius, 4px);
+}
+
+.warningText {
+  font-size: 0.875rem;
+  color: var(--color-sf-on-warning-container, #e65100);
+  margin: 0;
+}

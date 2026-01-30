@@ -1,0 +1,52 @@
+.toastContainer {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.toast {
+  padding: 1rem;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.toast.error {
+  background-color: rgb(var(--color-sf-error));
+  color: rgb(var(--color-sf-on-error));
+}
+
+.toast.warning {
+  background-color: rgb(var(--color-sf-warning));
+  color: rgb(var(--color-sf-on-warning));
+}
+
+.toast.success {
+  background-color: rgb(var(--color-sf-success));
+  color: rgb(var(--color-sf-on-success));
+}
+
+.toast.info {
+  background-color: rgb(var(--color-sf-info));
+  color: rgb(var(--color-sf-on-info));
+}
+
+.toast:hover {
+  opacity: 0.9;
+}

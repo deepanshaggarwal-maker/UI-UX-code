@@ -1,0 +1,17 @@
+{
+  "watch": [
+    "src/**/*.ts",
+    "src/data/design-system/hitachi-design-system.json",
+    ".env"
+  ],
+  "ignore": [
+    "src/**/*.test.ts",
+    "src/**/*.spec.ts",
+    "remotes/**",
+    "dist/**",
+    "node_modules/**"
+  ],
+  "ext": "ts,json",
+  "delay": 1000,
+  "verbose": true
+}

@@ -1,0 +1,190 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Hitachi Next Design System Configuration",
+  "description": "Editable design system configuration for code generation with light and dark theme support",
+  "type": "object",
+  "required": ["version", "designSystem", "colorTokens", "spacing", "breakpoints"],
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "Schema version",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "lastUpdated": {
+      "type": "string",
+      "format": "date"
+    },
+    "designSystem": {
+      "type": "object",
+      "required": ["name", "description"],
+      "properties": {
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "documentation": { "type": "string", "format": "uri" }
+      }
+    },
+    "activeTheme": {
+      "type": "string",
+      "description": "Currently active theme",
+      "enum": ["light", "dark"],
+      "default": "dark"
+    },
+    "themes": {
+      "type": "object",
+      "description": "Theme-specific color token configurations",
+      "properties": {
+        "dark": {
+          "type": "object",
+          "required": ["colorTokens"],
+          "properties": {
+            "colorTokens": {
+              "$ref": "#/definitions/colorTokensSchema"
+            }
+          }
+        },
+        "light": {
+          "type": "object",
+          "required": ["colorTokens"],
+          "properties": {
+            "colorTokens": {
+              "$ref": "#/definitions/colorTokensSchema"
+            }
+          }
+        }
+      }
+    },
+    "colorTokens": {
+      "$ref": "#/definitions/colorTokensSchema"
+    },
+    "spacing": {
+      "type": "object",
+      "required": ["description", "units"],
+      "properties": {
+        "description": { "type": "string" },
+        "units": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^\\d+(px|rem|em)$"
+          }
+        }
+      }
+    },
+    "breakpoints": {
+      "type": "object",
+      "required": ["description", "values"],
+      "properties": {
+        "description": { "type": "string" },
+        "values": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["minWidth", "gutter", "columns"],
+            "properties": {
+              "minWidth": { "type": "string" },
+              "gutter": { "type": "string" },
+              "columns": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "icons": {
+      "type": "object",
+      "properties": {
+        "description": { "type": "string" },
+        "package": { "type": "string" },
+        "sizes": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "spriteUrl": { "type": "string" },
+        "availableIcons": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "layoutComponents": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "description": { "type": "string" },
+          "props": { "type": "object" },
+          "example": { "type": "string" }
+        }
+      }
+    },
+    "stylingApproach": {
+      "type": "object",
+      "required": ["primary", "description", "prohibitions"],
+      "properties": {
+        "primary": { "type": "string" },
+        "description": { "type": "string" },
+        "alternative": { "type": "string" },
+        "prohibitions": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "utilityClasses": {
+      "type": "object",
+      "properties": {
+        "description": { "type": "string" },
+        "examples": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": { "type": "string" }
+          }
+        }
+      }
+    },
+    "componentStyling": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "props": { "type": "object" },
+          "example": { "type": "string" }
+        }
+      }
+    },
+    "codeGenerationRules": {
+      "type": "object",
+      "properties": {
+        "dataFetching": { "type": "object" },
+        "styling": { "type": "object" },
+        "layout": { "type": "object" },
+        "colorUsage": { "type": "object" },
+        "accessibility": { "type": "object" }
+      }
+    },
+    "validationRules": {
+      "type": "object",
+      "properties": {
+        "colorValidation": { "type": "object" },
+        "spacingValidation": { "type": "object" },
+        "breakpointValidation": { "type": "object" }
+      }
+    }
+  },
+  "definitions": {
+    "colorTokensSchema": {
+      "type": "object",
+      "description": "Semantic color tokens organized by purpose",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "description": { "type": "string" }
+        },
+        "additionalProperties": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$|^rgba?\\(.*\\)$"
+        }
+      }
+    }
+  }
+}

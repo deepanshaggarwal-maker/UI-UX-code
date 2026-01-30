@@ -1,0 +1,71 @@
+.container {
+  padding: 2rem;
+}
+
+.loading {
+  padding: 2rem;
+  color: rgb(var(--color-sf-on-surface-variant));
+}
+
+.emptyState {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: rgb(var(--color-sf-surface-variant));
+  border-radius: 8px;
+}
+
+.emptyState p {
+  color: rgb(var(--color-sf-on-surface-variant));
+}
+
+.codeBlock {
+  background: rgb(var(--color-sf-surface));
+  padding: 1rem;
+  border-radius: 4px;
+  overflow: auto;
+  color: rgb(var(--color-sf-on-surface));
+  border: 1px solid rgb(var(--color-sf-outline));
+  font-family: monospace;
+}
+
+.table {
+  width: 100%;
+  margin-top: 2rem;
+  border-collapse: collapse;
+}
+
+.tableHeader {
+  background: rgb(var(--color-sf-surface-variant));
+  text-align: left;
+  color: rgb(var(--color-sf-on-surface-variant));
+}
+
+.tableHeader th {
+  padding: 1rem;
+}
+
+.tableRow {
+  border-bottom: 1px solid rgb(var(--color-sf-outline-variant));
+}
+
+.tableRow:hover {
+  background: rgba(var(--color-sf-primary), 0.04);
+}
+
+.tableCell {
+  padding: 1rem;
+  color: rgb(var(--color-sf-on-surface));
+}
+
+.tableCellCode {
+  padding: 1rem;
+  font-family: monospace;
+  font-size: 0.9em;
+  color: rgb(var(--color-sf-on-surface));
+}
+
+.tableCellSmall {
+  padding: 1rem;
+  font-size: 0.9em;
+  color: rgb(var(--color-sf-on-surface-variant));
+}
